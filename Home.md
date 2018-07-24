@@ -1,3 +1,5 @@
+![Janusec](https://www.janusec.com/images/janusec.png)
+
 ## What is Janusec Application Gateway?  
 
 * WAF (Web Application Firewall)  
@@ -20,3 +22,4 @@ https://www.janusec.com/documentation/quick-start/
 
 > `https://www.janusec.com/.svn/entries`  
 
+![Janusec Application Gateway Screenshot](https://www.janusec.com/images/waf-demo2.png)
