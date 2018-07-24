@@ -8,9 +8,9 @@
 
 Golang.
 
-# Is any `Agent` required?  
+# Is there an Agent installation required for target servers?  
 
-No agent required.
+No agent.
 
 # Quick Start  
 
