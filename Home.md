@@ -1,4 +1,4 @@
-![Janusec](https://www.janusec.com/images/janusec.png)
+# Janusec Application Gateway  
 
 ## Introduction
 
@@ -6,11 +6,9 @@ Janusec Application Gateway, a golang-based application security solutions which
 
 ## Quick Start  
 
-https://www.janusec.com/documentation/quick-start/  
+https://janusec.github.io/documentation/quick-start/  
 
-## Demo: Code Leakage  
 
-> `https://www.janusec.com/.svn/entries`  
 
-![Janusec Application Gateway Screenshot](https://www.janusec.com/images/waf-demo2.png)
+
 
