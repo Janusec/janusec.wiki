@@ -10,9 +10,6 @@ https://janusec.github.io/documentation/quick-start/
 
 ## Release
 `wget https://www.janusec.com/download/janusec-latest.tar.gz`
-(Feb 15, 2020, v0.9.5)
 
-## Update  
-https://github.com/Janusec/janusec/wiki/Janusec-Application-Gateway-update-to-v0.9.5
 
 
