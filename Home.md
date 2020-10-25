@@ -8,7 +8,8 @@ Janusec Application Gateway English PPT: https://www.janusec.com/download/Januse
 
 ## Quick Start  
 
-https://janusec.github.io/documentation/quick-start/  
+中文: https://doc.janusec.com/cn/quick-start/  
+English: https://janusec.github.io/documentation/quick-start/  
 
 ## Release
 `wget https://www.janusec.com/download/janusec-latest.tar.gz`
